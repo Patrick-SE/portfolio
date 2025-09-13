@@ -1,0 +1,162 @@
+/* ==============================
+   Variables
+============================== */
+:root {
+  --color-bg: #ffffff;
+  --color-text: #222222;
+  --color-accent: #b30000;
+  --color-accent-hover: #8c0000;
+  --max-width: 1000px;
+  --font-body: Arial, sans-serif;
+}
+
+/* ==============================
+   Base Styles
+============================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  line-height: 1.6;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+}
+
+a {
+  color: var(--color-accent);
+  text-decoration: none;
+}
+
+a:hover,
+a:focus {
+  color: var(--color-accent-hover);
+  text-decoration: underline;
+}
+
+/* ==============================
+   Skip Link
+============================== */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: var(--color-accent);
+  color: #fff;
+  padding: 8px;
+  z-index: 100;
+}
+.skip-link:focus {
+  top: 10px;
+}
+
+/* ==============================
+   Layout
+============================== */
+header,
+main,
+footer {
+  max-width: var(--max-width);
+  margin: auto;
+  padding: 1rem;
+}
+
+/* ==============================
+   Header
+============================== */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header__title {
+  font-size: 1.5rem;
+}
+
+.header__nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+/* ==============================
+   About Section
+============================== */
+.about {
+  margin-top: 2rem;
+}
+.about__content {
+  display: grid;
+  gap: 1rem;
+}
+.about__img {
+  width: 200px;
+  justify-self: center;
+}
+
+/* ==============================
+   Projects Section
+============================== */
+.projects {
+  margin-top: 2rem;
+}
+.projects__grid {
+  display: grid;
+  gap: 1.5rem;
+}
+.project-card {
+  border: 1px solid #ddd;
+  padding: 1rem;
+  border-radius: 0.75rem;
+  transition: box-shadow 0.2s ease;
+}
+.project-card:hover,
+.project-card:focus-within {
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.project-card__link {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-weight: bold;
+}
+
+/* ==============================
+   Footer
+============================== */
+.footer {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+}
+
+/* ==============================
+   Responsive
+============================== */
+@media (min-width: 600px) {
+  .about__content {
+    grid-template-columns: 200px 1fr;
+    align-items: center;
+  }
+
+  .projects__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ==============================
+   Utility Classes
+============================== */
+
+hr {
+  opacity: 50%;
+}

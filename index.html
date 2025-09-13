@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patrick Bauzon - Portfolio</title>
+  <link rel="preload" href="css/styles.css" as="style">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Skip link for accessibility -->
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="header">
+    <h1 class="header__title">Patrick Bauzon</h1>
+    <nav class="header__nav">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header> <hr />
+
+  <!-- Main content -->
+  <main id="main">
+    <!-- About section -->
+    <section id="about" class="about">
+      <h2>About Me</h2>
+      <div class="about__content">
+        <img src="assets/picture.jfif" alt="Portrait of Patrick" class="about__img">
+        <p>
+          Hi, I’m Patrick, an aspiring web developer. I care about clean code, accessibility, and performance. <br />
+          This page demonstrates HTML + CSS best practices.
+        </p>
+      </div>
+    </section>
+
+    <!-- Projects section -->
+    <section id="projects" class="projects">
+      <h2>Projects</h2>
+      <div class="projects__grid">
+        <article class="project-card">
+          <h3>Barangay Management System</h3>
+          <p>A web app that helps barangay offices issue certificates and manage records efficiently.</p>
+          <a href="#" class="project-card__link">View Project</a>
+        </article>
+        <article class="project-card">
+          <h3>Student Portal</h3>
+          <p>A Laravel-based portal for senior high school students to view grades, schedules, and requests.</p>
+          <a href="#" class="project-card__link">View Project</a>
+        </article>
+        <article class="project-card">
+          <h3>Quizzer App</h3>
+          <p>A React Native quiz app for students to practice exams with a smooth, mobile-first experience.</p>
+          <a href="#" class="project-card__link">View Project</a>
+        </article>
+      </div>
+    </section>
+  </main> <br/>
+
+  <hr />
+  <!-- Footer -->
+  <footer id="contact" class="footer">
+    <p>Contact me at <a href="mailto:patrick@example.com">bauzonpatrick17@gmail.com</a></p>
+    <p>&copy; <span id="year">2025</span> Patrick Bauzon</p>
+  </footer>
+</body>
+</html>
